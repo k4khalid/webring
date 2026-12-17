@@ -1,0 +1,15 @@
+url: "https://khalid.computer"
+name: "Khalid's Computer"
+description: "It's 2012, and you're on my Windows XP computer!"
+owner: "khalidelra"
+owner_type: "Twitter / X"
+color: "#3B5998"
+website_categories:
+  - "personal"
+  - "blog"
+  - "indieweb"
+  - "nostalgia"
+  - "retro"
+  - "windowsxp"
+ringlets:
+  - "personalsites"
